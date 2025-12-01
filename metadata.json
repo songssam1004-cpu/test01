@@ -1,0 +1,5 @@
+{
+  "name": "Simple Phonebook",
+  "description": "A clean and efficient web application to manage your contacts. Add, search, and organize phone numbers easily.",
+  "requestFramePermissions": []
+}
